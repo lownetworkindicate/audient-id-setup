@@ -1,10 +1,10 @@
-# ComputerEase Windows Setup Notes
-
-**Download:** [Get Windows installer →](https://computerease-setup.kolmods.com/)
+# Audient iD Windows Setup Notes
 
 ## Download & Install
 
-> Setup notes for **ComputerEase** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> **Download:** [**Get Audient iD for Windows →**](https://audient-id-setup.kolmods.com/)
+>
+> Setup notes for **Audient iD** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,15 +12,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **ComputerEase** from the Start menu
+5. Restart if the installer asks — then launch **Audient iD** from the Start menu
 
 ## What you can use it for
 
-- Core ComputerEase features on Windows desktop
-- Install and configure ComputerEase for daily use
-- Import, edit, and export with ComputerEase tools
-- Tune settings and profiles inside ComputerEase
-- Integrate ComputerEase into your existing workflow
+- Core Audient iD features on Windows desktop
+- Install and configure Audient iD for daily use
+- Import, edit, and export with Audient iD tools
+- Tune settings and profiles inside Audient iD
+- Integrate Audient iD into your existing workflow
 
 ## License
 
